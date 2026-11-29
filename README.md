@@ -2,9 +2,9 @@
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）Web 界面用的 H.D.D 风格皮肤，外加一个「Fairy 模式」人设预设。宿主半边只读。
 
-An H.D.D style skin and a "Fairy mode" persona preset for the DeepSeek Harness Web UI. The host half is read-only: four GET routes, no child processes, no file writes. Unofficial fan project; no game assets are included.
+An H.D.D style skin and a "Fairy mode" persona preset for the DeepSeek Harness Web UI. The host half is read-only: four GET routes, no child processes, no file writes. Unofficial fan project with the original upstream visual assets bundled.
 
-![新会话页](docs/screenshot.jpg)
+![深色新会话页：已选择 Fairy 模式](docs/new-session-dark.png)
 
 由 [nomanlord/dsh-fairy-zzz](https://github.com/nomanlord/dsh-fairy-zzz) 精简改写而来，按 DSH 0.2.2 制作，在 macOS（0.2.2-rc.5）和 Windows（0.2.2-rc.3）上装过。
 
@@ -15,6 +15,14 @@ An H.D.D style skin and a "Fairy mode" persona preset for the DeepSeek Harness W
 - **眼徽**：空闲、思考、工作、完成四种状态；单击弹出用量气泡（账户余额、今天的花费、当前是否高峰时段）。
 - **「Fairy 模式」预设**：工具清单和自带的标准模式相同，只换了人设：冷静、精确、带一点冷幽默，称你为「主人」。
 - **设置 → Fairy**：眼徽显示与拖动、毛玻璃强度、外观。
+
+## 深色界面实拍
+
+以下截图来自本机 DSH 0.2.2-rc.5 实际加载本插件的 Web 界面，不是效果图。
+
+| Fairy 模式选择 | Fairy 设置 |
+| --- | --- |
+| ![深色界面中的 Fairy 模式选择](docs/fairy-preset-dark.png) | ![深色界面中的 Fairy 设置](docs/fairy-settings-dark.png) |
 
 ## 为什么是"只读"
 
@@ -53,17 +61,21 @@ dsh plugin --profile web add "link:/绝对路径/dsh-fairy-hdd"
 dsh plugin --profile web remove dsh-fairy-hdd
 ```
 
-## 可选素材
+## 随附素材
 
-仓库不带任何游戏素材。下面这些文件名是界面会去找的；没有它们时，侧栏标志改用眼徽，背景和角落动画不显示，其余不受影响。想要的话自己准备，放进 `assets/`（这个目录除了图标都不入库）：
+上游项目的界面素材已放在 `assets/`，克隆仓库即可使用，也会随插件包一起分发，无需另行下载。
 
 | 文件 | 用在哪 |
 | --- | --- |
+| `icon-180.png` | 插件图标 |
 | `brand-zzz.png` | 侧栏左上角的标志 |
 | `brand-heavy.ttf` | 侧栏标题的字体 |
 | `greet-bg.webp` | 开屏问候的背景图 |
 | `zzz-logo-bg.mp4`、`zzz-logo-bg-light.mp4` | 深色、浅色主题的动态背景 |
 | `loading.webm`、`bangboo-run-webm-27f.png` | 右下角和思考状态的小动画 |
+| `bangboo-run*.png`、`boot.mp4`、`poster.jpg`、`hero.png`、`zzz-logo-light.png` | 上游随附的备用素材，当前只读版未直接引用 |
+
+这些素材的来源与权利说明见 `NOTICE.md`。
 
 ## 已知情况
 

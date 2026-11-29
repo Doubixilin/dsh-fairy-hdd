@@ -31,7 +31,7 @@
     "index.js",
     "client.js",
     "cordis.patch.yml",
-    "assets/icon-180.png",
+    "assets",
     "licenses",
     "icon.svg",
     "README.md",
