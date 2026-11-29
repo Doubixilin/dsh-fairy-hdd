@@ -1,0 +1,53 @@
+{
+  "name": "dsh-fairy-hdd",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness Web 界面的 H.D.D 风格皮肤与「Fairy 模式」人设预设，宿主半边只读。 / An H.D.D style skin and a \"Fairy mode\" persona preset for the DeepSeek Harness Web UI, with a read-only host half.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Doubixilin/dsh-fairy-hdd.git"
+  },
+  "homepage": "https://github.com/Doubixilin/dsh-fairy-hdd#readme",
+  "bugs": {
+    "url": "https://github.com/Doubixilin/dsh-fairy-hdd/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "theme",
+    "skin",
+    "fairy"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./assets/icon-180.png",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "icon": "assets/icon-180.png",
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "assets/icon-180.png",
+    "licenses",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "NOTICE-fairy-dsh.md",
+    "locale"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
