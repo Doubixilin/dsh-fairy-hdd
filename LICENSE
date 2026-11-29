@@ -20,13 +20,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Third-party notice
-
-The eye-core SVG in client.js (FAIRY_EYE_SVG) and the voice/animation work
-adapted from Fairy-DSH are derived from
-https://github.com/Chengzhibense/Fairy-DSH (Apache-2.0).
-See NOTICE-fairy-dsh.md for the full attribution, source commit and the list
-of modifications.

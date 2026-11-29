@@ -1,7 +1,7 @@
 # 来源与许可
 
 - 本插件由 [nomanlord/dsh-fairy-zzz](https://github.com/nomanlord/dsh-fairy-zzz)（MIT，提交 `d651b1d`，2026-11-28）精简改写而来，原版权声明保留在 `LICENSE` 里。
-- 眼徽的几何与动效参数来自 [Chengzhibense/Fairy-DSH](https://github.com/Chengzhibense/Fairy-DSH)（Apache-2.0），说明见 `NOTICE-fairy-dsh.md` 和 `licenses/`。
+- `client.js` 里的眼徽 SVG（`FAIRY_EYE_SVG`）以及眼徽的几何与动效参数改自 [Chengzhibense/Fairy-DSH](https://github.com/Chengzhibense/Fairy-DSH)（Apache-2.0）。完整的署名、来源提交和改动清单见 `NOTICE-fairy-dsh.md`，许可证全文在 `licenses/`。
 - 本仓库自己的改动按 MIT 发布。
 
 ## 非官方声明
